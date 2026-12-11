@@ -12,21 +12,21 @@ Mod de Roland para Limbus Company (Lethe), basado en las mecánicas de Library o
 - **The Guests:** the enemy side levels up too and gets cards of its own.
 - **Sephirot abilities**, **Furioso** with the 9 Black Silence weapons and **Corona Lucis** at Emotion Level 5.
 - Voice lines and sounds from Library of Ruina.
-- Two modes, two languages (English / Spanish) and two models (Library of Ruina / IVsir).
+- Two modes, two languages (English / Spanish) and two models (Library of Ruina / MVsir).
 
 ### Which file do I download?
 Download **only one**:
 
-| Mode · Language | Library of Ruina model | IVsir model |
+| Mode · Language | Library of Ruina model | MVsir model |
 |---|---|---|
-| Balanced · English | `Roland_v3_Balanceada_Ingles_ModeloLoR.7z` | `Roland_v3_Balanceada_Ingles_ModeloIVsir.7z` |
-| Balanced · Spanish | `Roland_v3_Balanceada_Espanol_ModeloLoR.7z` | `Roland_v3_Balanceada_Espanol_ModeloIVsir.7z` |
-| OP · English | `Roland_v3_OP_Ingles_ModeloLoR.7z` | `Roland_v3_OP_Ingles_ModeloIVsir.7z` |
-| OP · Spanish | `Roland_v3_OP_Espanol_ModeloLoR.7z` | `Roland_v3_OP_Espanol_ModeloIVsir.7z` |
+| Balanced · English | `Roland_v3_Balanced_English_LoRModel.7z` | `Roland_v3_Balanced_English_MVsirModel.7z` |
+| Balanced · Spanish | `Roland_v3_Balanced_Spanish_LoRModel.7z` | `Roland_v3_Balanced_Spanish_MVsirModel.7z` |
+| OP · English | `Roland_v3_OP_English_LoRModel.7z` | `Roland_v3_OP_English_MVsirModel.7z` |
+| OP · Spanish | `Roland_v3_OP_Spanish_LoRModel.7z` | `Roland_v3_OP_Spanish_MVsirModel.7z` |
 
 - **Balanced:** made to be played with a team. Roland needs his allies.
 - **OP:** made to play Roland on his own.
-- **IVsir model:** Roland's models and animations made by IVsir. Only the visuals change, the gameplay is the same.
+- **MVsir model:** Roland's models and animations from MVsir's mod (art by zhu-mo_hardcore). Only the visuals change, the gameplay is the same.
 
 ### How to install
 1. You need **Lethe** and **ModularSkillScripts**.
@@ -36,15 +36,14 @@ Download **only one**:
 
 **Updating from an older version:** delete your old Roland folder from `Lethe\mods` first (renaming it is not enough, the game still loads it) and replace your old `RolandCardPicker.dll`.
 
-Install only **one** version at a time. If you use an IVsir version **and** also have the `roland_EN` mod installed, delete `BRoland.bundle` and `BRolandGun.bundle` from the Roland folder's `custom_appearance` (roland_EN already loads them).
+Install only **one** version at a time. If you use an MVsir version **and** also have the `roland_EN` mod installed, delete `BRoland.bundle` and `BRolandGun.bundle` from the Roland folder's `custom_appearance` (roland_EN already loads them).
 
 ### Found a bug?
 Tell me in the mod's thread on the Lethe Discord: what happened, a screenshot if you can, and your `BepInEx\LogOutput.log` (grab it before opening the game again).
 
 ### Credits
 - **Mod:** Deluxe
-- **IVsir models, sprites and animations:** IVsir, used with permission
-- **Art of the "Roland" mod:** zhu-mo_hardcore
+- **Models, sprites and animations of the MVsir versions:** original "Roland" mod by MVsir, art by zhu-mo_hardcore, used with permission (thanks to Mo_Jun)
 - **Library of Ruina assets, voices and sounds:** Project Moon
 - **Testing:** pedrobrpower
 - **Idea for the Spanish version:** Max
@@ -58,21 +57,21 @@ Tell me in the mod's thread on the Lethe Discord: what happened, a screenshot if
 - **Los Invitados:** el bando enemigo también sube de nivel y tiene sus propias cartas.
 - **Habilidades de las Sephirot**, el **Furioso** con las 9 armas del Silencio Negro y **Corona Lucis** en el Nivel de Emoción 5.
 - Frases y sonidos de Library of Ruina.
-- Dos modos, dos idiomas (inglés / español) y dos modelos (Library of Ruina / IVsir).
+- Dos modos, dos idiomas (inglés / español) y dos modelos (Library of Ruina / MVsir).
 
 ### ¿Qué archivo bajo?
 Bajá **uno solo**:
 
-| Modo · Idioma | Modelo de Library of Ruina | Modelo de IVsir |
+| Modo · Idioma | Modelo de Library of Ruina | Modelo de MVsir |
 |---|---|---|
-| Balanceada · Inglés | `Roland_v3_Balanceada_Ingles_ModeloLoR.7z` | `Roland_v3_Balanceada_Ingles_ModeloIVsir.7z` |
-| Balanceada · Español | `Roland_v3_Balanceada_Espanol_ModeloLoR.7z` | `Roland_v3_Balanceada_Espanol_ModeloIVsir.7z` |
-| OP · Inglés | `Roland_v3_OP_Ingles_ModeloLoR.7z` | `Roland_v3_OP_Ingles_ModeloIVsir.7z` |
-| OP · Español | `Roland_v3_OP_Espanol_ModeloLoR.7z` | `Roland_v3_OP_Espanol_ModeloIVsir.7z` |
+| Balanceada · Inglés | `Roland_v3_Balanced_English_LoRModel.7z` | `Roland_v3_Balanced_English_MVsirModel.7z` |
+| Balanceada · Español | `Roland_v3_Balanced_Spanish_LoRModel.7z` | `Roland_v3_Balanced_Spanish_MVsirModel.7z` |
+| OP · Inglés | `Roland_v3_OP_English_LoRModel.7z` | `Roland_v3_OP_English_MVsirModel.7z` |
+| OP · Español | `Roland_v3_OP_Spanish_LoRModel.7z` | `Roland_v3_OP_Spanish_MVsirModel.7z` |
 
 - **Balanceada:** pensada para jugar en equipo. Roland necesita a sus aliados.
 - **OP:** pensada para jugar a Roland solo.
-- **Modelo de IVsir:** los modelos y animaciones de Roland hechos por IVsir. Solo cambia lo visual, el juego es el mismo.
+- **Modelo de MVsir:** los modelos y animaciones de Roland del mod de MVsir (arte de zhu-mo_hardcore). Solo cambia lo visual, el juego es el mismo.
 
 ### Cómo instalarlo
 1. Necesitás **Lethe** y **ModularSkillScripts**.
@@ -82,15 +81,14 @@ Bajá **uno solo**:
 
 **Si tenías una versión anterior:** primero borrá tu carpeta vieja de Roland de `Lethe\mods` (cambiarle el nombre no alcanza, el juego la sigue cargando) y reemplazá tu `RolandCardPicker.dll` viejo.
 
-Instalá **una sola** versión a la vez. Si usás una versión de IVsir **y** además tenés instalado el mod `roland_EN`, borrá `BRoland.bundle` y `BRolandGun.bundle` de la carpeta `custom_appearance` de Roland (roland_EN ya los carga).
+Instalá **una sola** versión a la vez. Si usás una versión de MVsir **y** además tenés instalado el mod `roland_EN`, borrá `BRoland.bundle` y `BRolandGun.bundle` de la carpeta `custom_appearance` de Roland (roland_EN ya los carga).
 
 ### ¿Encontraste un bug?
 Avisame en el hilo del mod en el Discord de Lethe: qué pasó, una captura si podés y tu `BepInEx\LogOutput.log` (copialo antes de volver a abrir el juego).
 
 ### Créditos
 - **Mod:** Deluxe
-- **Modelos, sprites y animaciones de las versiones IVsir:** IVsir, con su permiso
-- **Arte del mod "Roland":** zhu-mo_hardcore
+- **Modelos, sprites y animaciones de las versiones MVsir:** mod original "Roland" de MVsir, arte de zhu-mo_hardcore, usados con permiso (gracias a Mo_Jun)
 - **Assets, voces y sonidos de Library of Ruina:** Project Moon
 - **Testeo:** pedrobrpower
 - **Idea de la versión en español:** Max
