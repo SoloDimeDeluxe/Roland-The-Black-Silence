@@ -3,6 +3,10 @@
 A Roland mod for Limbus Company (Lethe), built around Library of Ruina's mechanics.
 Mod de Roland para Limbus Company (Lethe), basado en las mecánicas de Library of Ruina. **[Español más abajo](#español)**
 
+> *Limbus Company's Roland, Library of Ruina's mechanics, Lobotomy Corporation's Sephirot. Three games, one Black Silence.*
+
+**[⬇ Download / Descargar](../../releases/latest)** · **[▶ Gameplay: Roland SOLOS every Nursefather & Apprentice](https://youtu.be/XiPqWFwdHng)** · **[Lethe](https://lethelc.site/)**
+
 ---
 
 ## English
@@ -15,7 +19,7 @@ Mod de Roland para Limbus Company (Lethe), basado en las mecánicas de Library o
 - Two modes, two languages (English / Spanish) and two models (Library of Ruina / MVsir).
 
 ### Which file do I download?
-Download **only one**:
+Download **only one** from the [latest release](../../releases/latest):
 
 | Mode · Language | Library of Ruina model | MVsir model |
 |---|---|---|
@@ -28,15 +32,22 @@ Download **only one**:
 - **OP:** made to play Roland on his own.
 - **MVsir model:** Roland's models and animations from MVsir's mod (art by zhu-mo_hardcore). Only the visuals change, the gameplay is the same.
 
-### How to install
-1. You need **Lethe** and **ModularSkillScripts**.
-2. Extract the `.7z` (7-Zip or WinRAR).
-3. Put the `!Roland - The Black Silence (...)` folder in `Limbus Company\BepInEx\plugins\Lethe\mods`.
-4. Put `RolandCardPicker.dll` in `Limbus Company\BepInEx\plugins`. Don't skip it: the Emotion Cards, the Emotion bars and the Furioso effects run on it.
+### How to install (2 minutes, do it in order)
+0. **You need:** Limbus Company with **[Lethe](https://lethelc.site/)** already working, and **ModularSkillScripts**.
+1. **Extract** the `.7z` (Windows 11 opens it on its own; on Windows 10 use 7-Zip or WinRAR).
+2. **Open your game folder:** the one with `LimbusCompany.exe` and `BepInEx`.
+3. **Delete every old Roland:** in `BepInEx\plugins\Lethe\mods`, delete all folders that start with `!Roland` (renaming them is not enough).
+4. **Copy the Roland folder** `!Roland - The Black Silence (...)` straight into `BepInEx\plugins\Lethe\mods`.
+   - ✅ `...\mods\!Roland - The Black Silence (balanced)\custom_limbus_data`
+   - ❌ `...\mods\Roland_v3_...\!Roland - The Black Silence (balanced)\...` (folder inside a folder)
+5. **Copy `RolandCardPicker.dll`** into `BepInEx\plugins` (**not** into `mods`). Replace the old one if asked.
+6. **Play.** In battle, Roland shows an Emotion bar and lets you pick Emotion Cards. If not, check step 5.
 
-**Updating from an older version:** delete your old Roland folder from `Lethe\mods` first (renaming it is not enough, the game still loads it) and replace your old `RolandCardPicker.dll`.
+**MVsir versions only:** if you also have the `roland_EN` mod, delete `BRoland.bundle` and `BRolandGun.bundle` from the Roland folder's `custom_appearance`.
 
-Install only **one** version at a time. If you use an MVsir version **and** also have the `roland_EN` mod installed, delete `BRoland.bundle` and `BRolandGun.bundle` from the Roland folder's `custom_appearance` (roland_EN already loads them).
+> ⚠️ **Never** install Balanced and OP together: only **one** `!Roland` folder in `mods`. Never put the `.dll` inside `mods`.
+
+Every download includes this guide step by step: `READ ME FIRST - How to install.txt`.
 
 ### Found a bug?
 Tell me in the mod's thread on the Lethe Discord: what happened, a screenshot if you can, and your `BepInEx\LogOutput.log` (grab it before opening the game again).
@@ -60,7 +71,7 @@ Tell me in the mod's thread on the Lethe Discord: what happened, a screenshot if
 - Dos modos, dos idiomas (inglés / español) y dos modelos (Library of Ruina / MVsir).
 
 ### ¿Qué archivo bajo?
-Bajá **uno solo**:
+Bajá **uno solo** del [último release](../../releases/latest):
 
 | Modo · Idioma | Modelo de Library of Ruina | Modelo de MVsir |
 |---|---|---|
@@ -73,15 +84,22 @@ Bajá **uno solo**:
 - **OP:** pensada para jugar a Roland solo.
 - **Modelo de MVsir:** los modelos y animaciones de Roland del mod de MVsir (arte de zhu-mo_hardcore). Solo cambia lo visual, el juego es el mismo.
 
-### Cómo instalarlo
-1. Necesitás **Lethe** y **ModularSkillScripts**.
-2. Descomprimí el `.7z` (con 7-Zip o WinRAR).
-3. Poné la carpeta `!Roland - The Black Silence (...)` en `Limbus Company\BepInEx\plugins\Lethe\mods`.
-4. Poné `RolandCardPicker.dll` en `Limbus Company\BepInEx\plugins`. No te lo saltees: las Cartas de Emoción, las barras de Emoción y los efectos del Furioso funcionan con él.
+### Cómo instalarlo (2 minutos, en orden)
+0. **Necesitás:** Limbus Company con **[Lethe](https://lethelc.site/)** ya funcionando, y **ModularSkillScripts**.
+1. **Descomprimí** el `.7z` (Windows 11 lo abre solo; en Windows 10 usá 7-Zip o WinRAR).
+2. **Abrí la carpeta del juego:** la que tiene `LimbusCompany.exe` y `BepInEx`.
+3. **Borrá todo Roland viejo:** en `BepInEx\plugins\Lethe\mods`, borrá todas las carpetas que empiecen con `!Roland` (cambiarles el nombre no alcanza).
+4. **Copiá la carpeta de Roland** `!Roland - The Black Silence (...)` directo adentro de `BepInEx\plugins\Lethe\mods`.
+   - ✅ `...\mods\!Roland - The Black Silence (balanced)\custom_limbus_data`
+   - ❌ `...\mods\Roland_v3_...\!Roland - The Black Silence (balanced)\...` (carpeta adentro de otra carpeta)
+5. **Copiá `RolandCardPicker.dll`** en `BepInEx\plugins` (**no** en `mods`). Si pregunta, reemplazá el viejo.
+6. **A jugar.** En la pelea, Roland muestra una barra de Emoción y te deja elegir Cartas de Emoción. Si no, revisá el paso 5.
 
-**Si tenías una versión anterior:** primero borrá tu carpeta vieja de Roland de `Lethe\mods` (cambiarle el nombre no alcanza, el juego la sigue cargando) y reemplazá tu `RolandCardPicker.dll` viejo.
+**Solo versiones MVsir:** si además tenés el mod `roland_EN`, borrá `BRoland.bundle` y `BRolandGun.bundle` de la carpeta `custom_appearance` de Roland.
 
-Instalá **una sola** versión a la vez. Si usás una versión de MVsir **y** además tenés instalado el mod `roland_EN`, borrá `BRoland.bundle` y `BRolandGun.bundle` de la carpeta `custom_appearance` de Roland (roland_EN ya los carga).
+> ⚠️ **Nunca** instales la Balanceada y la OP juntas: **una sola** carpeta `!Roland` en `mods`. Nunca pongas el `.dll` adentro de `mods`.
+
+Cada descarga trae esta guía paso a paso: `LEEME PRIMERO - Cómo instalar.txt`.
 
 ### ¿Encontraste un bug?
 Avisame en el hilo del mod en el Discord de Lethe: qué pasó, una captura si podés y tu `BepInEx\LogOutput.log` (copialo antes de volver a abrir el juego).
